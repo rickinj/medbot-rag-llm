@@ -1,0 +1,10 @@
+langchain
+langchain-ollama
+flask
+sentence-transformers
+pydantic
+pypdf
+python-dotenv
+langchain-pinecone
+langchain-community
+-e .
